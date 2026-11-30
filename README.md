@@ -1,34 +1,35 @@
-# Theta Network
+# IoTeX Network
 
 ## Decentralized AI Cloud and Web3 Blockchain Infrastructure
 
-> **Theta Network** is a decentralized cloud infrastructure network for AI, media, and Web3 applications. Its ecosystem combines Theta EdgeCloud, a hybrid cloud-edge computing platform providing GPU resources for AI and other computational workloads, with Theta Blockchain, an EVM-compatible blockchain supporting smart contracts, decentralized applications, payments, and network incentives. Theta focuses on making distributed GPU computing more accessible while providing blockchain infrastructure for decentralized applications and digital ecosystems.
+> **IoTeX Network** is building decentralized infrastructure for Real-World AI, connecting physical devices, real-world data, AI agents, and blockchain-based systems. Combining an EVM-compatible Layer 1 blockchain, decentralized identity, verifiable data processing, hardware integration, and AI services, IoTeX enables developers to build applications that connect intelligent systems with real-world infrastructure. Its ecosystem provides building blocks for decentralized physical infrastructure networks (DePIN), machine identity, AI-driven applications, and Web3 services, enabling machines, agents, and devices to interact within open, verifiable, and programmable ecosystems.
 
 ---
 
 ## Core Infrastructure
 
-- **Theta EdgeCloud**: Hybrid cloud-edge computing platform providing GPU resources for AI, machine learning, inference, model training, rendering, and containerized workloads.
-- **Theta Blockchain**: EVM-compatible blockchain infrastructure supporting smart contracts, decentralized applications, transactions, and Web3 services.
-- **Theta Edge Network**: Distributed network of computing and infrastructure resources supporting workloads across the Theta ecosystem.
-- **Decentralized AI Computing**: GPU infrastructure for AI model inference, model training, generative AI, and other compute-intensive applications.
-- **Web3 Infrastructure**: Blockchain infrastructure for developers building smart contracts, decentralized applications, token-based systems, and digital services.
-- **DePIN Ecosystem**: Distributed infrastructure network that enables hardware and compute-resource providers to participate in the ecosystem.
-- **AI Model Development and Training**: Enable AI researchers and developers to leverage collectively contributed datasets to build more diverse, personalized, and human-grounded AI models.
+- **IoTeX Layer 1 Blockchain**: EVM-compatible blockchain infrastructure supporting smart contracts, decentralized applications, machine interactions, and Web3 services.
+- **ioID**: Decentralized identity infrastructure for machines, devices, and AI agents, enabling verifiable identities, programmable wallets, and trusted interactions.
+- **W3bstream**: Off-chain computing infrastructure designed to process real-world data and support verifiable computation for decentralized physical infrastructure networks.
+- **ioConnect**: Embedded SDK and hardware integration infrastructure for connecting devices to decentralized identity and Web3 ecosystems.
+- **QuickSilver Pro**: AI models and cloud development environments accessible through an OpenAI-compatible API for AI developers and agents.
+- **Trio**: AI-powered services for multimodal analysis, machine decision-making, and video-based intelligence.
+- **DePIN Infrastructure**: Modular infrastructure connecting physical devices, data, computing, blockchain, and decentralized networks.
 - **Blockchain Incentives**: Token-based mechanisms supporting network participation, staking, payments, and rewards.
 
 ---
 
 ## Ecosystem and Development Directions
 
-- **Decentralized AI Ecosystem**: Expanding decentralized infrastructure for AI development, deployment, inference, and distributed computing.
-- **AI Agent Infrastructure**: Supporting AI agents, agentic applications, and AI-powered services through decentralized compute infrastructure.
-- **AI-Powered Web3 Applications**: Enabling developers to build AI-driven applications that leverage blockchain infrastructure, smart contracts, and decentralized services.
-- **Scalable Decentralized GPU Computing**: Expanding distributed GPU infrastructure to support growing demand for AI training, inference, and generative AI.
-- **AI and Blockchain Integration**: Connecting decentralized computing, blockchain-based coordination, smart contracts, and AI workloads.
-- **Web3 Infrastructure Expansion**: Supporting decentralized applications, blockchain ecosystems, digital ownership, and Web3 services.
-- **Decentralized AI Infrastructure for Enterprises**: Providing flexible computing infrastructure for AI startups, enterprises, research teams, and developers.
-- **AI Agent Economy**: Exploring infrastructure and incentive mechanisms supporting AI agents, decentralized applications, and emerging AI-driven digital economies.
+- **Real-World AI Integration**: Connecting AI systems and agents with real-world data, devices, and physical infrastructure.
+- **Machine and Agent Identity**: Establishing verifiable identities for devices, machines, and AI agents through decentralized identity infrastructure.
+- **Verifiable Data Processing**: Processing real-world data through off-chain computing and verification mechanisms for decentralized applications.
+- **AI Agent Infrastructure**: Building AI-powered applications and agents that interact with APIs, data sources, devices, and decentralized systems.
+- **Multimodal AI**: AI services for video analysis, machine decisions, and multimodal application development.
+- **Smart Contract Development**: Building blockchain applications using EVM-compatible infrastructure and Solidity smart contracts.
+- **Hardware Integration**: Connecting embedded systems, physical devices, and infrastructure through SDKs and identity-based protocols.
+- **DePIN Development**: Building decentralized infrastructure networks involving physical devices, data, services, and incentive mechanisms.
+- **Web3 Applications**: Developing decentralized applications and services that combine blockchain, real-world data, and AI-enabled functionality.
 
 
 [![React](https://img.shields.io/badge/React-16.13.1-61dafb?logo=react)](#)
@@ -89,5 +90,5 @@ npm start
 - Tag related issues/tasks.
 
 ## Confidentiality
-This repository is proprietary to **Theta Network**.
+This repository is proprietary to **IoTeX Network**.
 
